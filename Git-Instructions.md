@@ -1,6 +1,7 @@
 We use to [github](http://www.github.com) for version control, the repositories are:
 
-    https://github.com/micramm/HaeffnerLabLattice
+    Common Files: git://github.com/djgorman/Haeffner-Lab-LabRAD-Tools.git
+    Lattice Experiment: https://github.com/micramm/HaeffnerLabLattice
 
 The following two links are excellent resources for getting started and understanding the github operations.
 
