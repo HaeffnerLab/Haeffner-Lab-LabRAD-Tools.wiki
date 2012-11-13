@@ -1,4 +1,4 @@
 Set the environmental variable ``PYTHONPATH`` to include script files:
-On linux, edit ``~/.bashrc`` with the line:
+On linux, add the following line to ``/etc/environment``
 
-``export PYTHONPATH=$PYTHONPATH:/home/lattice/LabRAD/lattice``
+``export PYTHONPATH=$PYTHONPATH:/home/lattice/LabRAD/``
