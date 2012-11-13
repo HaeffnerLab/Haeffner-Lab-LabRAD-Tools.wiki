@@ -10,6 +10,6 @@ The following two links are excellent resources for getting started and understa
 
 To set up git, follow the helpful instructions <http://help.github.com/linux-set-up-git/>
 
-To start using our repository use (for HaeffnerLabLattice.git) in a given directory use:
+To start using the repository in a given directory:
 
     git clone git://github.com/djgorman/Haeffner-Lab-LabRAD-Tools.git directory
