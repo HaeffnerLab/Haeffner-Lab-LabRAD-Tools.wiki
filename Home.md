@@ -43,9 +43,9 @@ Install pylabrad on: [Mac OS X 10.8 Mountain Lion](wiki/Installation-Mountain-Li
 
 Install pylabrad on: [Windows 7](wiki/Installation-Windows-7)
 
-Setup settings for our [lab](wiki/Lab-Installation)
-
 Set up the [Environmental Variables](wiki/Environmental-Variables)
+
+Additional settings for our [lab](wiki/Lab-Installation)
 
 ## Initial steps after installation
 
