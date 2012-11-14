@@ -45,7 +45,7 @@ Install pylabrad on: [Windows 7](wiki/Installation-Windows-7)
 
 Set up the [Environmental Variables](wiki/Environmental-Variables)
 
-Additional settings for our [lab](wiki/Lab-Installation)
+Additional installation of lab-specific [settings](wiki/Lab-Installation)
 
 ## Initial steps after installation
 
