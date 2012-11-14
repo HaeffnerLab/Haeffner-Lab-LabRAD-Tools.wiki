@@ -15,7 +15,7 @@ To achieve this, add the LabRAD directory to ``PYTHONPATH``
 
 ## LabRAD Registry
 
-The Registry belongs in the ``/experiment_name/`` folder. One can place it there and update the location in LabRAD [Manager](wiki/LabRAD-Manager)
+The Registry belongs in the ``/experiment_name/`` folder. One can place it there and update the location in LabRAD [Manager](LabRAD-Manager)
 
 ## Using the common files
 
