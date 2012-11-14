@@ -29,6 +29,8 @@ Semahpore [Client](wiki/Semahpore-Client)
 
 ## Server Descriptions
 
+Node [Server](wiki/Node-Server)
+
 Serial [Server](wiki/Serial-Server)
 
 APT Motor [Server](wiki/APT-Motor-Server)
