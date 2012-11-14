@@ -15,3 +15,10 @@ To achieve this, add the LabRAD directory to ``PYTHONPATH``
 
 ## Using the common files
 
+We run any of the common code directly from the /common/ folder, without making additional copies. For example: the node server looks inside /common/ for available servers, and the central GUI imports widgets from /common/clients/ . With this method, we avoid unnecessary duplication and version-tracking. The common files can easily be updated by running
+
+    git pull
+
+from the /common/ directory. 
+
+
