@@ -35,3 +35,17 @@ When a server or a client requires additional settings, these will be contained 
 
 ## Lab Development
 
+The common files are shared among all the experiments and, as such one has to be careful updating them. An incorrect update that breaks a server or a client and is pushed up to the master branch will propagated as soon as any experiments runs ``git pull``. 
+
+If a change is trivial such as deleting an empty line, or putting in a useful ``print`` statement, or adding a new server, one can make the change and push it up. However for more serious updates, please follow the guidelines below:
+
+1. Run ``git pull`` to make sure the master branch is up to date.
+
+2. Make a new branch with a descriptive name: ``git branch branch_name``
+
+3. Check out the new branch and make the necessary changes. One can test these changes with own experimental code. We should try to be as backwards-compatible as possible, especially for mature servers.
+
+4. Push the new branch to github for review: ``git push origin branch_name``. Let the person responsible know that you've made a change that needs review.
+
+5. If the change is accepted, it will be merged into the master branch. One can then delete the branch branch_name.
+
