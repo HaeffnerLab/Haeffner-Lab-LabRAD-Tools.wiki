@@ -9,7 +9,7 @@
 
 * Check the installed [Version](wiki/Check-Version)
 
-* Start using [node](wiki/Node-Server) server for launch other servers 
+* Start using [node](wiki/Node-Server) server to launch other servers 
 
 ## Tutorial
 
