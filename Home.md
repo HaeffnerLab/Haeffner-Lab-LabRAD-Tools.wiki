@@ -9,6 +9,8 @@
 
 * Check the installed [Version](wiki/Check-Version)
 
+* Start using [node](wiki/Node-Server) server for launch other servers 
+
 ## Tutorial
 
 How to use [Units](wiki/Units-in-LabRAD)
@@ -48,8 +50,6 @@ Install pylabrad on: [Windows 7](wiki/Installation-Windows-7)
 Set up the [Environmental Variables](wiki/Environmental-Variables)
 
 Additional installation of lab-specific [settings](wiki/Lab-Installation)
-
-Initial [steps](wiki/Initial-Steps) after installation.
 
 ## Development with Git
 
