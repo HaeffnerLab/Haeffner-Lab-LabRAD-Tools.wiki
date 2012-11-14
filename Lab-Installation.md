@@ -7,7 +7,7 @@ Each experiment uses two git repositories: Haeffner-Lab-LabRAD-Tools for common 
            \common\...
            \experiment_name\...
 
-where common is the cloned Haeffner-Lab-LabRAD-Tools repository and experiment_name is the experiment-specific repository. Having \__init__.py there indicates that this is a package. This allows for easy import of files from either directory using:
+where common is the cloned Haeffner-Lab-LabRAD-Tools repository and experiment_name is the experiment-specific repository. Having ``__init__.py`` there indicates that this is a package. This allows for easy import of files from either directory using:
 
     import common.folder.file
 
