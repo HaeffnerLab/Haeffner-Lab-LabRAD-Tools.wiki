@@ -1,3 +1,7 @@
+## Introduction
+
+This page describes how the common lab files are shared among different experiments, while each experiment also maintains its own git repository. It may be useful to read through the git [instructions](Git-Instructions) before proceeding. 
+
 ## Directory Structure
 
 Each experiment uses two git repositories: Haeffner-Lab-LabRAD-Tools for common servers and clients and one containing code that is only useful for that experiment. To achieve this, we use the following directory structure
@@ -30,4 +34,3 @@ from the ``/common/`` directory.
 When a server or a client requires additional settings, these will be contained in a separate configuration file, i.e ''config.py''. When this is the case an example file for the configuration will be provided and names ''config.py'.example''. The experiment should then make a copy of this file and rename it to ''config.py''. In order to avoid pushing the experiment-specific file back to git, add it the list of files ignored by git ''.gitignore''.
 
 ## Lab Development
-
