@@ -19,7 +19,7 @@ To achieve this, add the LabRAD directory to ``PYTHONPATH``
 
 ## LabRAD Registry
 
-The Registry belongs in the ``/experiment_name/`` folder. One can place it there and update the location in LabRAD [Manager](LabRAD-Manager)
+While the Manager is distributed with the common files, The Registry is experiment-specific and belongs in the ``/experiment_name/`` folder. One can place it there as long as the the location is [updated](LabRAD-Manager) in LabRAD Manager.
 
 ## Using the common files
 
@@ -34,3 +34,4 @@ from the ``/common/`` directory.
 When a server or a client requires additional settings, these will be contained in a separate configuration file, i.e ''config.py''. When this is the case an example file for the configuration will be provided and names ''config.py'.example''. The experiment should then make a copy of this file and rename it to ''config.py''. In order to avoid pushing the experiment-specific file back to git, add it the list of files ignored by git ''.gitignore''.
 
 ## Lab Development
+
