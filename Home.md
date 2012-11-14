@@ -51,8 +51,6 @@ Additional installation of lab-specific [settings](wiki/Lab-Installation)
 
 Initial [steps](wiki/Initial-Steps) after installation.
 
-To change the available servers: [Updating Registry]
-
 ## Development with Git
 
 [Git Instructions](wiki/Git-Instructions)
