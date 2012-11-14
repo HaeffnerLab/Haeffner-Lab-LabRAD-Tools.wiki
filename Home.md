@@ -49,9 +49,11 @@ Set up the [Environmental Variables](wiki/Environmental-Variables)
 
 Additional installation of lab-specific [settings](wiki/Lab-Installation)
 
-## Initial steps after installation
+Initial Steps after installation 
 
-To change the available servers: [Updating Registry](wiki/Initial_Setup)
+## Initial [steps](wiki/Initial-Steps) after installation.
+
+To change the available servers: [Updating Registry]
 
 ## Development with Git
 
