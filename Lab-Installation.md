@@ -1,11 +1,4 @@
-### Additional Environmental Variables 
-
-Set the environmental variable ``PYTHONPATH`` to include script files:
-On linux, add the following line to ``/etc/environment``, e.g:
-
-``export PYTHONPATH=$PYTHONPATH:/home/USERNAME/LabRAD/``
-
-# Code Structure
+## Directory Structure
 
 Each experiment uses two git repositories: Haeffner-Lab-LabRAD-Tools for common servers and clients and one containing code that is only useful for that experiment. To achieve this, we use the following directory structure
 
@@ -14,6 +7,8 @@ Each experiment uses two git repositories: Haeffner-Lab-LabRAD-Tools for common 
            \common\...
            \experiment_name\...
 
-where common is the cloned Haeffner-Lab-LabRAD-Tools repository and experiment_name is the experiment-specific repository. Having __init__.py there indicates that this is a package. This allows for easy import of files from either directory using:
+where common is the cloned Haeffner-Lab-LabRAD-Tools repository and experiment_name is the experiment-specific repository. Having \__init__.py there indicates that this is a package. This allows for easy import of files from either directory using:
 
     import common.folder.file
+
+To achieve this, add the LabRAD directory to ``PYTHONPATH``
