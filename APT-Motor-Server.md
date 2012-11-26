@@ -46,7 +46,7 @@ For a more complicated and thorough client, refer to the GUI APTMotorClient.py. 
 
 #### Version 1.1
 
-* Separate configuration file (thanks <@soenkemoeller>)
+* Separate configuration file (thanks [@soenkemoeller](https://github.com/soenkemoeller)
 * Improved stopServer method in case of identification error
 * Simplified settings and improved comments
 
