@@ -36,6 +36,14 @@ The limits of the stage are 6.5mm in each direction!
 
 For a more complicated and thorough client, check out APTMotorClient.py.
 
+### Version Tracking
+
+#### Version 1.1
+
+* Separate configuration file (thanks Soenke)
+* Improved stopServer method in case of identification error
+* Simplified settings and improved comments
+
 
 
 
