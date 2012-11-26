@@ -19,6 +19,8 @@ Advanced Twisted [Concepts](wiki/Advanced-Twisted)
 
 Writing GUI Clients [Guidelines](wiki/Writing-Gui-Clients-Guidelines)
 
+Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-Basic)
+
 **Confusing items**:
 
 * @inlinecallbacks
