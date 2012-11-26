@@ -34,6 +34,7 @@ For a more complicated and thorough client, check out APTMotorClient.py.
 ### To Do
 
 * Improve unit handling by requiring LabRAD units.
+* Is it possible to get the limits directly from the hardware?
 
 ### Version Tracking
 
