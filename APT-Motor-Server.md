@@ -6,30 +6,34 @@ The APT Motor Server interfaces with **Thorlabs TDC001** motorized translation s
 
 Simply modify the provided ``APT_config.py.example`` to provide names of serial numbers of the translation stages.
 
-### Client
+### Simple Usage
 
-The server is designed to handle multiple stages (as defined in 'deviceDict') by accessing them each separately in a different LabRAD context. Server functions can be explored in APTMotorServer.py (the functions decorated with @setting). As an example, we will try to address the two stages in the above section by retrieving their serial numbers and moving them to different positions. **Note: The device takes units of millimeters.** 
+The server is designed to handle multiple stages (as defined in 'deviceDict') by accessing them each separately in a different LabRAD context. The following is a sample script that selects by a particular translation stage and performs basic movement:
 
-
+First connect to LabRAD server
     import labrad
     cxn = labrad.connect()
     server = cxn.apt_motor_server
-    # find available devices
+
+Find available devices:
     availableDevices = server.get_available_devices()
-    # we know that there are only two devices (though we could loop through all of them)
-    LRcontext = cxn.context() # assign a unique context to the Left-Right stage
-    server.select_device(availableDevices[i], context = LRcontext) # select the device
-    UDcontext = cxn.context() # assign a unique context to the Up-Down stage
-    server.select_device(availableDevices[i], context = UDcontext) # select the device
-    # now we can address the devices
-    print server.get_serial_number(context = LRcontext) # get serial number of Left-Right stage
-    print server.get_serial_number(context = UDcontext) # get serial number of Up-Down stage
-    server.move_relative(.001, context = LRcontext) # move the Left-Right stage by 1 micron.
-    server.move_absolute(1.00, context = UDcontext) # move the Up-Down stage to the 1.000mm position
 
-The limits of the stage are 6.5mm in each direction!
+Select the first available device (in this context) #needlink
 
-For a more complicated and thorough client, check out APTMotorClient.py.
+    server.select_device(availableDevices[0])
+
+Perform basic tasks:
+
+    print server.get_serial_number()
+    server.move_relative(.001) # move the Left-Right stage by 1 micron.
+    server.move_absolute(1.00) # move the Up-Down stage to the 1.000mm position
+
+For a more complicated and thorough client, refer to the GUI APTMotorClient.py. #needlink
+
+### Caveats 
+
+* The device takes units of millimeters (see To do)
+* The default limits of the stage are 6.5mm in each direction (see to do)
 
 ### To Do
 
@@ -43,7 +47,6 @@ For a more complicated and thorough client, check out APTMotorClient.py.
 * Separate configuration file (thanks Soenke)
 * Improved stopServer method in case of identification error
 * Simplified settings and improved comments
-
 
 
 
