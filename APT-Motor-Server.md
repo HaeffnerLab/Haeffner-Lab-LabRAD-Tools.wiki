@@ -1,15 +1,10 @@
 ### Overview
 
-The APT Motor Server controls the **ONLY** the Thorlabs TDC001 motorized translation stage controller box (Serial numbers begin with '8'.) Unfortunately, the driver for the controller box will only work on **WINDOWS** as it is a dll. The LabRAD server allows a client to perform basic functions such as movement and retrieving information from the device.
+The APT Motor Server interfaces with Thorlabs TDC001 motorized translation stage controller box (translation stage serial numbers begin with '8'). The server uses the driver's dll library to communicate with the controller box and only works on Windows. It allows to perform basic functions such as movement and retrieving information from the translation stages.
 
 ### Setting Up
 
-In your version of APTMotorServer.py, find 'deviceDict' and define your device by name and serial number. For example:
-
-    'Axial LR': stage('Axial LR', 8######0)
-    'Axial UD': stage('Axial UD', 8######1)
-
-That's it! You can now run the server. The server will initialize all stages defined in the dictionary.
+Simply modify the provided ``APT_config.py.example`` to provide names of serial numbers of the translation stages.
 
 ### Client
 
