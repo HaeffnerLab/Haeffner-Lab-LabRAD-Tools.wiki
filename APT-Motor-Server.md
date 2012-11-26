@@ -1,6 +1,6 @@
 ### Overview
 
-The APT Motor Server interfaces with Thorlabs TDC001 motorized translation stage controller box (translation stage serial numbers begin with '8'). The server uses the driver's dll library to communicate with the controller box and only works on Windows. It allows to perform basic functions such as movement and retrieving information from the translation stages.
+The APT Motor Server interfaces with '''Thorlabs TDC001''' motorized translation stage controller box (translation stage serial numbers begin with '8'). The server uses the driver's dll library to communicate with the controller box and only works on Windows. It allows to perform basic functions such as movement and retrieving information from the translation stages.
 
 ### Setting Up
 
