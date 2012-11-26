@@ -6,7 +6,7 @@
 
 The stopServer method is meant for cleanup actions that have to be called when the server is required to stop. This method is executed, for example, when the nodeserver #needlink stops running the given server, or whenever the server exits with an error such as the identification error. #needlink.
 
-Since it's not known ahead of time when stopServer may get called, it's important to clean up any possible state of the server. Suppose some big object is created in ``initServer`` and requires to be cleaned up open exit:
+Since it's not known ahead of time when stopServer may get called, it's important account for any possible state of the server. Suppose some big object is created in ``initServer`` and requires to be cleaned up open exit:
 
    def initServer()
        self.my_object = big_object()
