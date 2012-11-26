@@ -31,6 +31,10 @@ The limits of the stage are 6.5mm in each direction!
 
 For a more complicated and thorough client, check out APTMotorClient.py.
 
+### To Do
+
+* Improve unit handling by requiring LabRAD units.
+
 ### Version Tracking
 
 #### Version 1.1
