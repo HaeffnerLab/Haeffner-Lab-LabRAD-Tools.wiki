@@ -34,7 +34,7 @@ For a more complicated and thorough client, refer to the GUI APTMotorClient.py. 
 
 ### Caveats 
 
-* The device takes units of millimeters (see To do)
+* The device takes units of millimeters (see to do)
 * The default limits of the stage are 6.5mm in each direction (see to do)
 
 ### To Do
@@ -46,7 +46,7 @@ For a more complicated and thorough client, refer to the GUI APTMotorClient.py. 
 
 #### Version 1.1
 
-* Separate configuration file (thanks [@soenkemoeller](https://github.com/soenkemoeller)
+* Separate configuration file (thanks [@soenkemoeller](https://github.com/soenkemoeller) )
 * Improved stopServer method in case of identification error
 * Simplified settings and improved comments
 
