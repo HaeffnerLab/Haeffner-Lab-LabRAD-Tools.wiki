@@ -11,11 +11,13 @@ Simply modify the provided ``APT_config.py.example`` to provide names of serial 
 The server is designed to handle multiple stages (as defined in 'deviceDict') by accessing them each separately in a different LabRAD context. The following is a sample script that selects by a particular translation stage and performs basic movement:
 
 First connect to LabRAD server
+
     import labrad
     cxn = labrad.connect()
     server = cxn.apt_motor_server
 
 Find available devices:
+
     availableDevices = server.get_available_devices()
 
 Select the first available device (in this context) #needlink
