@@ -19,6 +19,8 @@ Then make a new virtual env
     mkvirtualenv labrad
 ## Install pylabrad
 
+There are two ways to install ``pylabrad``, described in the subsections below.
+
 ### Through PIP
 
 This is the easiest way but may not provide the latest bug-fixes.
