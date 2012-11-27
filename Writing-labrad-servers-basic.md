@@ -24,10 +24,9 @@ Perhaps more pythonic is:
     def stopServer():
         try:
             self.my_object.cleanup():
-        except NameError:
+        except AttributeError:
             pass
 
 Note that stopServer may return a deferred, which means that one can ``yield`` inside the method. with additional ``@inlineCallbacks`` decorator. #needlink
 
 #### initContext
-
