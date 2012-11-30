@@ -94,7 +94,7 @@ The list of all predefined fundamental constants can be seen in _/labrad/units.p
 
 * A known bug where comparing a value with units with a floating number such as `` WithUnit(1,'ms') < 2.0``  results in RuntimeError, Maximum Recursion Exceeded. 
 
-** This happens because in ``labrad.units``: the line ``return cmp(self, other)`` of ``__lt__(self, other)`` calls ``__lt__(self, other)`` again. Likely ``cmp`` calls ``__gt__`` of a ``float`` which then calls ``__lt__`` once again. In python 3 ``cmp`` and ``__cmp___`` were removed because of such issues. These issues can be solved by having something similar to ``__eq__`` where ``False`` is returned if two objects are not of the same type.
+* * This happens because in ``labrad.units``: the line ``return cmp(self, other)`` of ``__lt__(self, other)`` calls ``__lt__(self, other)`` again. Likely ``cmp`` calls ``__gt__`` of a ``float`` which then calls ``__lt__`` once again. In python 3 ``cmp`` and ``__cmp___`` were removed because of such issues. These issues can be solved by having something similar to ``__eq__`` where ``False`` is returned if two objects are not of the same type.
 
 ### All methods
 
