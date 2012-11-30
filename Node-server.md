@@ -5,3 +5,30 @@
 ## Lookup Directories
 
 The Node Server looks for launchable servers by scanning a list of directories from ``.ini`` files and any other files containing the expected header. The list of scanned directories for each node is set list of strings in the Registry under the key ``directories`` in ``/Node/node-name/`` .
+
+## Caveats
+
+There is an error message on startup . "Could not flatten 'LABRADNODE' to _.". This is a known bug and does not harm the functionality in any way.
+
+### Advanced Description
+
+The problem turns out to be related to type parsing. It occurs on the line
+
+dispatcher.send('status', servers=self.status())
+
+where self.status() is a list of tuples [tuple_a, tuple_b, ...] where
+the tuple_a[4] is cls.environVars. This item can either be an empty
+list [], or a list of strings i.e ['LABRADNODE']
+
+The issue with type parsing is that the type returned by
+labrad.types.getType for this object has '_'
+for the cls.environVars entry and then  ['LABRADNODE'] can't be
+flattened to '_'.
+
+Not sure what the expected functionality is for such a case.
+Should the node server returns [''] instead of [], or is this a bug in
+labrad.types.getType? Right now
+
+getType(['str', None']) returns *s
+but
+getType([None, 'str']) returns *_
