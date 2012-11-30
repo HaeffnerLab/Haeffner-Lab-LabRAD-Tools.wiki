@@ -92,6 +92,10 @@ The list of all predefined fundamental constants can be seen in _/labrad/units.p
     >>> val.inUnitsOf('')
     Value(1000.0, '')
 
+* A known bug where the following line results in RuntimeError
+
+    WithUnit(1,'ms') < 2.0
+
 ### All methods
 
 #### labrad.units.WithUnit
