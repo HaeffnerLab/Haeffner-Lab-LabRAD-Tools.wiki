@@ -27,10 +27,4 @@ flattened to '_'.
 
 Not sure what the expected functionality is for such a case.
 Should the node server returns [''] instead of [], or is this a bug in
-labrad.types.getType? Right now
-
-getType(['str', None']) returns *s
-
-but
-
-getType([None, 'str']) returns *_
+``labrad.types.getType``? Right now``getType(['str', None'])`` returns ``*s`` but ``getType([None, 'str']) `` returns ``*_``
