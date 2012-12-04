@@ -16,7 +16,9 @@ Start using the virtual environment. To make permanent add this command to /etc/
     source virtualenvwrapper.sh
 
 Then make a new virtual env
+
     mkvirtualenv labrad
+
 ## Install pylabrad
 
 There are two ways to install ``pylabrad`` described in the subsections below.
