@@ -17,6 +17,8 @@ How to use [Units](wiki/Units-in-LabRAD)
 
 Advanced Twisted [Concepts](wiki/Advanced-Twisted)
 
+Learn more about the LabRAD [Manager](wiki/Labrad manager)
+
 Writing GUI Clients [Guidelines](wiki/Writing-Gui-Clients-Guidelines)
 
 Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-(Basic\))
