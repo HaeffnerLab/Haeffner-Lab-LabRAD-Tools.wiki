@@ -11,7 +11,7 @@ Each experiment uses two git repositories: Haeffner-Lab-LabRAD-Tools for common 
            \common\...
            \experiment_name\...
 
-where common is the cloned Haeffner-Lab-LabRAD-Tools repository and experiment_name is the experiment-specific repository. Having ``__init__.py`` there indicates that this is a package. This allows for easy import of files from either directory using:
+where common is the cloned Haeffner-Lab-LabRAD-Tools repository and experiment_name is the experiment-specific repository.  The file ``__init__.py`` is an empty file that indicates it's in a package. This allows for easy import of files from either directory using:
 
     import common.folder.file
 
@@ -48,4 +48,3 @@ If a change is trivial such as deleting an empty line, or putting in a useful ``
 4. Push the new branch to github for review: ``git push origin branch_name``. Let the person responsible know that you've made a change that needs review.
 
 5. If the change is accepted, it will be merged into the master branch. One can then delete the branch branch_name.
-
