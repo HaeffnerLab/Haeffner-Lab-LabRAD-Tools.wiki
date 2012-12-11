@@ -9,6 +9,10 @@ Changed the original serial_server_v1_1 found among provided LabRAD [modules](ht
 
 ### Troubleshooting
 
+#### Port Names Keep Changing
+
+Devices may get assigned a new port name (COM1 instead of COM0 or ttyUSB1 instead of ttyUSBO) if they are restarted while the port is open. This is the case when the serial server and the device server are both running. To avoid this issue, the device server has to be turned off before power cycling or disconnecting the device.
+
 #### Ubuntu Ports Not Found
 
 On Linux, if no serial ports are found, make sure the user has the right permissions to open the serial ports.
