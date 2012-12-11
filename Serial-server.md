@@ -4,7 +4,7 @@
 
 #### Version 1.2 ####
 
-Changes to the original serial_server_v1_1 found among provided LabRAD [modules](http://sourceforge.net/projects/labradmodules/files/Hardware%20Interface%20Servers/Serial%20Ports/) include:
+Changed the original serial_server_v1_1 found among provided LabRAD [modules](http://sourceforge.net/projects/labradmodules/files/Hardware%20Interface%20Servers/Serial%20Ports/) 
 
 * support for both windows and linux
 * additional settings for flushing input and output
