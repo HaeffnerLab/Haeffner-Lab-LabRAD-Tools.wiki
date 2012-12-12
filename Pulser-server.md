@@ -1,3 +1,11 @@
+### Programming Pulse Sequences
+
+#### DDS (new board)
+
+
+
+### Version Tracking
+
 #### Version 1.0.3
 
 * Simplified clearing pmt counts when either the count rate or the mode is changed. Now, after every change first two counts from the FPGA are removed. This removed all spikes.
