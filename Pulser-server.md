@@ -2,6 +2,7 @@
 
 #### DDS (phase coherent dds board)
 
+The new DDS boards maintain phase coherence of the generated RF signal if the generated frequency is kept constant. For example, if the pulse sequence has two pulses at the same frequency, they will have the same phase as measured relative to some external clock. Switching the frequency destroys phase coherence even if it is then switched back to the original value.
 
 
 
