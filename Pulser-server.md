@@ -1,4 +1,12 @@
-### Version 1.0
+#### Version 1.0.2
+
+* Bug fix: InCommunication DeferredLock was not used while using the 'output' setting. This led to freezes while rapidly turning pulser off and on.
+
+#### Version 1.0.1
+
+* Added resetstepDuration parameter to the HardwareConfiguration. This controls the duration of the TTL pulses used to advance and reset the DDS boards. Should be set to 2.
+
+#### Version 1.0
 
 * Adds the ability to have an optical 2nd PMT, and DAC. (Merge from Dylan, CCT).
 * Fixed bug of not programming remaining pulses if a 0-length dds pulse encountered.
