@@ -1,3 +1,7 @@
+#### Version 1.0.3
+
+* Simplified clearing pmt counts when either the count rate or the mode is changed. Now, after every change first two counts from the FPGA are removed. This removed all spikes.
+
 #### Version 1.0.2
 
 * Bug fix: InCommunication DeferredLock was not used while using the 'output' setting. This led to freezes while rapidly turning pulser off and on.
