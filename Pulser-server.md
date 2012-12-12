@@ -2,7 +2,13 @@
 
 #### DDS (phase coherent dds board)
 
+##### Phase Coherence
+
 The phase coherent DDS boards maintain phase coherence of the generated RF signal if the generated frequency is kept constant. For example, if the pulse sequence has two back-to-back pulses of the same frequency, they will have the same phase as measured relative to an external clock. Any change of frequency destroys phase coherence.
+
+##### Immediate Switching
+
+Switching the frequency on the DDS board takes several microseconds but changing the amplitude is immediate. Therefore to achieve switch to the new pulse conditions with no delays, the frequency has to be programmed first, and then the amplitude should be changed at the start time of the pulse. A 5 microsecond difference between frequency and amplitude programming should be sufficient.
 
 ### Version Tracking
 
