@@ -1,6 +1,8 @@
 ### Programming Pulse Sequences
 
-#### DDS (new board)
+#### DDS (phase coherent dds board)
+
+
 
 
 
