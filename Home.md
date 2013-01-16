@@ -43,6 +43,8 @@ APT Motor [Server](wiki/APT-Motor-Server)
 
 Pulser [Server](wiki/Pulser-Server)
 
+Multiplexer [Server](wiki/Multiplexer-Server)
+
 ## Installation
 
 Install pylabrad on: [Kubuntu 12.04](wiki/Installation-pylabrad-Kubuntu-12.04)
