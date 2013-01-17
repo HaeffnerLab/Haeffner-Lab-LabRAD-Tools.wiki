@@ -12,6 +12,10 @@ Switching the frequency on the DDS board takes several microseconds but changing
 
 ### Version Tracking
 
+#### Version 1.1
+
+* Ability to do Line Triggering
+
 #### Version 1.0.3
 
 * Simplified clearing pmt counts when either the count rate or the mode is changed. Now, after every change first two counts from the FPGA are removed. This removed all spikes.
