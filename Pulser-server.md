@@ -1,5 +1,17 @@
 ### Programming Pulse Sequences
 
+#### DDS and TTL Pulses
+
+#### Using pulse_sequence
+* provide some examples, files
+
+#### Photon Counting
+
+* readout
+* time tags
+
+#### Plot Sequence / Human Readout
+
 #### DDS (phase coherent dds board)
 
 ##### Phase Coherence
