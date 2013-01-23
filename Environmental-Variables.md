@@ -8,8 +8,6 @@ You should also name your computer something useful:
 
 * LABRADNODE=LaserRoom
 
-* PYTHONPATH=$PYTHONPATH:/home/username/labradfolder      (should not not be in .bashrc)
-
 The port can also be specified, but we only use the default. Changing the port will break Delphi-based Registry Editor.
 
 * LABRADPORT=7682
