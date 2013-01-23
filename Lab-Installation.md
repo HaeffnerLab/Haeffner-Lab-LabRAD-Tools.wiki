@@ -17,8 +17,7 @@ where common is the cloned Haeffner-Lab-LabRAD-Tools repository and experiment_n
 
 To achieve this, add the LabRAD directory to ``PYTHONPATH`` in ``~/.bashrc``, i.e
 
-    export PYTHONPATH=/home/user/LabRAD_directory/:$PYTHONPATH
-
+    export PYTHONPATH=$HOME/LabRAD/:$PYTHONPATH
 
 ## LabRAD Registry
 
