@@ -15,7 +15,10 @@ where common is the cloned Haeffner-Lab-LabRAD-Tools repository and experiment_n
 
     import common.folder.file
 
-To achieve this, add the LabRAD directory to ``PYTHONPATH`` in ``~/.bashrc``
+To achieve this, add the LabRAD directory to ``PYTHONPATH`` in ``~/.bashrc``, i.e
+
+  export PYTHONPATH=/home/lattice/LabRAD/:$PYTHONPATH
+
 
 ## LabRAD Registry
 
