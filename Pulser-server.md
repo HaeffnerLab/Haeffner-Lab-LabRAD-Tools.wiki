@@ -26,7 +26,7 @@ Switching the frequency on the DDS board takes several microseconds but changing
 
 #### Version 1.15
 
-* DDS Hardware settings distinguish between remote dds boards and phase coherent dds boards. This allows for phase coherent boards that are local. See parameters ``phase_coherent_model`` and ``remote`` in ``HardwareConfiguration.py``.
+* DDS Hardware settings distinguish between remote dds boards and phase coherent dds boards. This allows for phase coherent boards that are local. See parameters ``phase_coherent_model`` and ``remote`` in ``HardwareConfiguration.py.sample``.
 
 #### Version 1.1
 
