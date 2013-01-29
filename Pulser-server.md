@@ -20,7 +20,7 @@ The phase coherent DDS boards maintain phase coherence of the generated RF signa
 
 ##### Immediate Switching
 
-Switching the frequency on the DDS board takes several microseconds but changing the amplitude is immediate. Therefore to achieve switch to the new pulse conditions with no delays, the frequency has to be programmed first, and then the amplitude should be changed at the start time of the pulse. A 5 microsecond difference between frequency and amplitude programming should be sufficient.
+Switching the frequency on the DDS board takes several microseconds but changing the amplitude is immediate. Therefore to achieve switch to the new pulse conditions with no delays, the frequency has to be programmed first, and then the amplitude should be changed at the start time of the pulse. A 6 microsecond difference between frequency and amplitude programming should be sufficient.
 
 ### Version Tracking
 
