@@ -24,6 +24,10 @@ Switching the frequency on the DDS board takes several microseconds but changing
 
 ### Version Tracking
 
+#### Version 1.16
+
+* Changed the limits for line triggering offset to (0,15000) \mus. Due to a discretionary between the real clock and the pulser clock, the maximum is slightly less than 1 / 60 Hz.
+
 #### Version 1.15
 
 * DDS Hardware settings distinguish between remote dds boards and phase coherent dds boards. This allows for phase coherent boards that are local. See parameters ``phase_coherent_model`` and ``remote`` in ``HardwareConfiguration.py.sample``.
