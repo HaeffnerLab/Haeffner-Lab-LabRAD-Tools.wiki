@@ -43,10 +43,10 @@ If a change is trivial such as deleting an empty line, or putting in a useful ``
 
 1. Run ``git pull`` to make sure the master branch is up to date.
 
-2. Make a new branch with a descriptive name: ``git branch branch_name``
+2. Make a new development branch from the master with a descriptive name: ``git branch branch_name``
 
-3. Check out the new branch and make the necessary changes. One can test these changes with own experimental code. We should try to be as backwards-compatible as possible, especially for mature servers.
+3. Check out the new development branch and make the necessary changes. One can test these changes with own experimental code. We should try to be as backwards-compatible as possible, especially for mature servers.
 
-4. Push the new branch to github for review: ``git push origin branch_name``. Let the person responsible know that you've made a change that needs review.
+4. Make sure there have been no other changes to the master branch since you made the development branch. If there have, you need to first merge those into the development branch before proceeding. Push the development branch to github for review: ``git push origin branch_name``. Let the person responsible know that you've made a change that needs review.
 
 5. If the change is accepted, it will be merged into the master branch. One can then delete the branch branch_name.
