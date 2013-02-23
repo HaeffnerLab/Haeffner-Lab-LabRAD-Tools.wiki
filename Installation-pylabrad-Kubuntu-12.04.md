@@ -100,7 +100,7 @@ Then reboot and copy the files in ``API/Python/`` to the ``ok`` subfolder of the
 
 ## Desktop Shortcuts
 
-It is convenient to make a desktop launch for example, to launch the the node server. To do that, first make a bash script '''startNodeServer.sh''' as follows:
+It is convenient to make a desktop launch for example, to launch the the node server. To do that, first make a bash script ```startNodeServer.sh``` as follows:
 
     #!/bin/bash
     source virtualenvwrapper.sh
@@ -108,5 +108,6 @@ It is convenient to make a desktop launch for example, to launch the the node se
     twistd -n labradnode
     exit 0
  
-and then make a desktop launcher with the command. The '''-i''' option is necessary for the script to be aware of the standard environmental variables.
+and then make a desktop launcher with the command. The ```-i``` option is necessary for the script to be aware of the standard environmental variables.
+
     bash -i /some_path/startNodeServer.sh
