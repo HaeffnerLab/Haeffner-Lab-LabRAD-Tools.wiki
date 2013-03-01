@@ -1,8 +1,8 @@
 # Check status 
 
 To update/check the git hub first go to the right folder, e.g.
-'LabRAD/lattice
-LabRAD/common'
+*__LabRAD/lattice__
+*__LabRAD/common__
 
 Check status
  git status
