@@ -13,7 +13,7 @@ Changed the original serial_server_v1_1 found among provided LabRAD [modules](ht
 
 Devices may get assigned a new port name (COM1 instead of COM0 or ttyUSB1 instead of ttyUSBO) if they are restarted while the port is open. This is the case when the serial server and the device server are both running. To avoid this issue, the device server has to be turned off before power cycling or disconnecting the device.
 
-Alternatively, by defining udev rules, we can address each device using an alias regardless of which port it decides to connect to.  Say, for example, that our Attocube piezo controller is currently assigned to /dev/ttyUSB1. Using udevadm, we can determine the full device path.
+Alternatively, by defining udev rules, we can address each device using an alias regardless of which port it decides to connect to.  Say, for example, that our Attocube piezo controller is currently assigned to /dev/ttyUSB1. Using udevadm, we can determine its full device path.
 
     $ udevadm info -q path -n /dev/ttyUSB1
     /devices/pci0000:00/0000:00:1d.7/usb2/2-2/2-2.6/2-2.6:1.0/ttyUSB1/tty/ttyUSB1
