@@ -1,4 +1,4 @@
-= Check status =
+# Check status 
 
 To update/check the git hub first go to the right folder, e.g.
  LabRAD/lattice
@@ -7,7 +7,7 @@ To update/check the git hub first go to the right folder, e.g.
 Check status
  git status
 
-= Add files =
+# Add files
 
 Add new files
  git add <file>
@@ -15,7 +15,7 @@ Add new files
 Add all new files (with output)
  git add * -v
 
-= Commit changes =
+#  Commit changes
 
 Commit changes
  git commit -m 'message'
@@ -23,7 +23,7 @@ Commit changes
 Add all and commit changes
  git commit -a -m 'message'
 
-= Push/Pull =
+#  Push/Pull 
 
 Push / Pull
  git push
