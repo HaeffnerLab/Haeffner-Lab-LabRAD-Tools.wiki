@@ -79,7 +79,7 @@ We can then use this output to list all udev attributes of our device/all of its
 
     +Attributes of more parent devices...
 
-In my brief experience, the KERNELS and ATTRS{serial} attributes of the 4th parent device has been enough to uniquely identify each USB device. We can then write these attributes, as well as an alias, to a .rules file in the /etc/udev/rules.d directory, e.g., /etc/udev/rules.d/assign-USB.rules.
+In my brief experience, the KERNELS and ATTRS{serial} attributes of the 4th parent device have been enough to uniquely identify each USB device. We can then write these attributes, as well as an alias, to a .rules file in the /etc/udev/rules.d directory, e.g., /etc/udev/rules.d/assign-USB.rules.
 
     KERNELS=="2-2.6",ATTRS{serial}=="FTF89AE9",SYMLINK+="attocube"
 
