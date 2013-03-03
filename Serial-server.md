@@ -74,7 +74,7 @@ Alternatively, by defining udev rules, we can address each device using an alias
 
     +Attributes of more parent devices...
 
-In my brief experience, the KERNELS and ATTRS{serial} attributes of the 4th parent device have been enough to uniquely identify each USB device. We can then write these attributes, as well as an alias, to a .rules file in the /etc/udev/rules.d directory, e.g., /etc/udev/rules.d/assign-USB.rules.
+The combination of manufacturer, product, and serial should uniquely identify each device. We can use these attributes to assign a permanent alias. Edit the ```.rules``` file in the ```/etc/udev/rules.d``` directory, e.g., /etc/udev/rules.d/assign-USB.rules.
 
     KERNELS=="2-2.6",ATTRS{serial}=="FTF89AE9",SYMLINK+="attocube"
 
