@@ -57,7 +57,7 @@ In addition to the basic pylabrad installation, the user may want to install sci
 ### pyserial
     pip install pyserial
 ### miscellaneous pip packages 
-    pip install bitarray ipython psutil
+    pip install bitarray ipython psutil treedict
 ### qutip
  http://qutip.googlecode.com/svn/doc/2.2.0/html/installation.html#installation-on-ubuntu-linux
 ### PyQt 
