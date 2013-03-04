@@ -16,63 +16,11 @@ Devices may get assigned a new port name (COM1 instead of COM0 or ttyUSB1 instea
 Alternatively, by defining udev rules, we can address each device using an alias regardless of which port it decides to connect to.  Say, for example, that our Attocube piezo controller is currently assigned to /dev/ttyUSB1. Using udevadm, we can determine complete information about the device attributes:
 
     $ udevadm info -a --name /dev/ttyUSB1
-    looking at device '/devices/pci0000:00/0000:00:1d.7/usb2/2-2/2-2.6/2-2.6:1.0/ttyUSB1/tty/ttyUSB1':
-        KERNEL=="ttyUSB1"
-        SUBSYSTEM=="tty"
-        DRIVER==""
-
-     looking at parent device '/devices/pci0000:00/0000:00:1d.7/usb2/2-2/2-2.6/2-2.6:1.0/ttyUSB1':
-        KERNELS=="ttyUSB1"
-        SUBSYSTEMS=="usb-serial"
-        DRIVERS=="ftdi_sio"
-        ATTRS{latency_timer}=="1"
-        ATTRS{port_number}=="0"
-
-     looking at parent device '/devices/pci0000:00/0000:00:1d.7/usb2/2-2/2-2.6/2-2.6:1.0':
-        KERNELS=="2-2.6:1.0"
-        SUBSYSTEMS=="usb"
-        DRIVERS=="ftdi_sio"
-        ATTRS{bInterfaceNumber}=="00"
-        ATTRS{bAlternateSetting}==" 0"
-        ATTRS{bNumEndpoints}=="02"
-        ATTRS{bInterfaceClass}=="ff"
-        ATTRS{bInterfaceSubClass}=="ff"
-        ATTRS{bInterfaceProtocol}=="ff"
-        ATTRS{supports_autosuspend}=="1"
-        ATTRS{interface}=="USB Serial Converter"
-
-     looking at parent device '/devices/pci0000:00/0000:00:1d.7/usb2/2-2/2-2.6':
-        KERNELS=="2-2.6"
-        SUBSYSTEMS=="usb"
-        DRIVERS=="usb"
-        ATTRS{configuration}==""
-        ATTRS{bNumInterfaces}==" 1"
-        ATTRS{bConfigurationValue}=="1"
-        ATTRS{bmAttributes}=="a0"
-        ATTRS{bMaxPower}==" 44mA"
-        ATTRS{urbnum}=="3731378"
-        ATTRS{idVendor}=="0403"
-        ATTRS{idProduct}=="6001"
-        ATTRS{bcdDevice}=="0600"
-        ATTRS{bDeviceClass}=="00"
-        ATTRS{bDeviceSubClass}=="00"
-        ATTRS{bDeviceProtocol}=="00"
-        ATTRS{bNumConfigurations}=="1"
-        ATTRS{bMaxPacketSize0}=="8"
-        ATTRS{speed}=="12"
-        ATTRS{busnum}=="2"
-        ATTRS{devnum}=="36"
-        ATTRS{devpath}=="2.6"
-        ATTRS{version}==" 2.00"
-        ATTRS{maxchild}=="0"
-        ATTRS{quirks}=="0x0"
-        ATTRS{avoid_reset_quirk}=="0"
-        ATTRS{authorized}=="1"
+    ...
         ATTRS{manufacturer}=="FTDI"
         ATTRS{product}=="USB Serial Converter"
         ATTRS{serial}=="FTF89AE9"
-
-    +Attributes of more parent devices...
+    ...
 
 The combination of manufacturer, product, and serial should uniquely identify each device. We can use these attributes to assign a permanent alias. Create a ```.rules``` file in the ```/etc/udev/rules.d``` directory, e.g., ```/etc/udev/rules.d/assign-USB.rules```.
 
