@@ -61,7 +61,7 @@ In addition to the basic pylabrad installation, the user may want to install sci
 ### qutip
     pip install cython
  Download the latest qutip installation and run:
- python setup.py install
+    python setup.py install
 ### PyQt 
 
 PyQt is needed for development and execution of graphical applications. To install, one needs to first build SIP. Download SIP ``4.13.3snapshot`` (at the time of writing this) from <http://www.riverbankcomputing.com/software/sip/download>. 
