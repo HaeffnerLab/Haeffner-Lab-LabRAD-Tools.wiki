@@ -45,6 +45,8 @@ Pulser [Server](wiki/Pulser-Server)
 
 Multiplexer [Server](wiki/Multiplexer-Server)
 
+GPIB Bus [Server](wiki/GPIB-bus-server)
+
 ## Installation
 
 Install pylabrad on: [Kubuntu 12.04](wiki/Installation-pylabrad-Kubuntu-12.04)
