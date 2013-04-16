@@ -33,6 +33,8 @@ Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-(Basic\))
 
 Semahpore [Client](wiki/Semahpore-Client)
 
+Drift Tracker Gui [Client](wiki/Drift-Tracker-Gui-Client)
+
 ## Server Descriptions
 
 Node [Server](wiki/Node-Server)
