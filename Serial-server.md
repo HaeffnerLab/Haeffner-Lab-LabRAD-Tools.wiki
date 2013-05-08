@@ -2,7 +2,7 @@
 
 #### Version 1.3 ####
 
-* Improved port finding on all platforms. Requires pyserial >= .6
+* Improved port finding on all platforms. Requires pyserial >= 2.6
 
 #### Version 1.2 ####
 
