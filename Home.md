@@ -47,6 +47,8 @@ Pulser [Server](wiki/Pulser-Server)
 
 Multiplexer [Server](wiki/Multiplexer-Server)
 
+Data Vault [Server](wiki/Data-Vault-server)
+
 GPIB Bus [Server](wiki/GPIB-bus-server)
 
 ## Installation
