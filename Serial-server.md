@@ -1,5 +1,9 @@
 ### Version Tracking ###
 
+#### Version 1.3 ####
+
+* Improved port finding on all platforms. Requires pyserial >= .6
+
 #### Version 1.2 ####
 
 Changed the original serial_server_v1_1 found among provided LabRAD [modules](http://sourceforge.net/projects/labradmodules/files/Hardware%20Interface%20Servers/Serial%20Ports/) 
