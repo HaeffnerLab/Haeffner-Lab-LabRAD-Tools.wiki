@@ -1,3 +1,7 @@
+## Overview
+
+The Andor Camera server interfaces with Andor CCD Cameras. It communicates with the hardware through Andor SDK. To access the SDK in python we load the DLL library with '''ctypes'''.
+
 ## Installation
 
 * Requires pyqtgraph
