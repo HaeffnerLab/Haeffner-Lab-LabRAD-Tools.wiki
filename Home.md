@@ -43,6 +43,8 @@ Serial [Server](wiki/Serial-Server)
 
 APT Motor [Server](wiki/APT-Motor-Server)
 
+Andor Server [Server](wiki/Andor-Camera-Server)
+
 Pulser [Server](wiki/Pulser-Server)
 
 Multiplexer [Server](wiki/Multiplexer-Server)
