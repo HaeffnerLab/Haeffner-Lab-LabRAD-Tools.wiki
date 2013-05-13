@@ -1,10 +1,11 @@
 ## Overview
 
-The Andor Camera server interfaces with Andor CCD Cameras. It communicates with the hardware through Andor SDK. To access the SDK in python we load the DLL library with `ctypes`.
+The Andor Camera server interfaces with Andor CCD Cameras. It communicates with the hardware through Andor SDK. As such the camera can only run on a Windows machine. To access the SDK in python we load the DLL library with `ctypes`.
+
+The server is also provides a graphical user interface to view the streaming camera images. This is done directly instead of having a separate GUI client to speed up the display of live images. All of the functionality can, of course, also be accessed through the standard server settings.
 
 ## Installation
 
-* Requires pyqtgraph
+* Requires [pyqtgraph](http://www.pyqtgraph.org/)
 
-* pyqtgraph works faster if there's a c and c++ compiler installed. need mingw. 
-copy stdref from C:\MinGW\lib\gcc\mingw32\4.7.2\include to C:\MinGW\include
+* pyqtgraph works faster if there are c and c++ compilers installed on the machine. To get them on Windows, install [MinGW](http://www.mingw.org/). If there are any issues with `stdref.h`, copy the file from`C:\MinGW\lib\gcc\mingw32\4.7.2\include` to `C:\MinGW\include`.
