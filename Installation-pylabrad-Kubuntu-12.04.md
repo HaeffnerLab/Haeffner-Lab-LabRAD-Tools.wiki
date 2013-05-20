@@ -51,6 +51,20 @@ In addition to the basic pylabrad installation, the user may want to install sci
 ### matplotlib
     sudo apt-get install libpng12-dev libjpeg8-dev libfreetype6-dev
     pip install matplotlib
+
+#### configure to use Qt4 backend
+
+Edit configuration file found with
+
+    workon labrad
+    python
+    import matplotlib
+    print matplotlib.matplotlib_fname()
+
+to state:
+
+    backend      : Qt4Agg
+
 ### scipy
     sudo apt-get install libatlas-base-dev gfortran
     pip install scipy
