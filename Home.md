@@ -6,7 +6,7 @@ LabRAD is an open source experimental control software developed by John Martini
 
 ## Quick Start
 
-* Follow the installation instructions below.
+* Follow the installation [instructions](wiki/#installation) below.
 
 * Check the installed [Version](wiki/Check-Version)
 
