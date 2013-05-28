@@ -1,3 +1,5 @@
+# LabRAD Guide
+
 ## Introduction
 
 ## Quick Start
