@@ -1,6 +1,6 @@
 # LabRAD Guide
 
-LabRAD is an experimental control software developed by John Martinis [group](http://web.physics.ucsb.edu/~martinisgroup/software.shtml).
+LabRAD is an open source experimental control software developed by John Martinis [group](http://web.physics.ucsb.edu/~martinisgroup/software.shtml) at UCSB.  It was designed to scale well to deal with the complexity of modern quantum computing experiments. 
 
 ## Introduction
 
