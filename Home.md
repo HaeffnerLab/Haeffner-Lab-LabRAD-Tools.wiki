@@ -1,5 +1,7 @@
 # LabRAD Guide
 
+LabRAD is an experimental control software developed by John Martinis [group](http://web.physics.ucsb.edu/~martinisgroup/software.shtml).
+
 ## Introduction
 
 ## Quick Start
