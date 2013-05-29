@@ -54,6 +54,10 @@ Data Vault [Server](wiki/Data-Vault-server)
 
 GPIB Bus [Server](wiki/GPIB-bus-server)
 
+## Additional Tips
+
+* [Ipython]
+
 ## Installation
 
 Install pylabrad on: [Kubuntu 12.04](wiki/Installation-pylabrad-Kubuntu-12.04)
