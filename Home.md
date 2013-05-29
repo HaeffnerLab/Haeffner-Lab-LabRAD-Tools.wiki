@@ -56,7 +56,7 @@ GPIB Bus [Server](wiki/GPIB-bus-server)
 
 ## Additional Tips
 
-* [Ipython]
+* [[Ipython]]
 
 ## Installation
 
