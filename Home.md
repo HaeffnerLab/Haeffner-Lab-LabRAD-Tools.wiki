@@ -16,6 +16,8 @@
 
 How to use [Units](wiki/Units-in-LabRAD)
 
+How to use [Signals](wiki/Signals-in-LabRAD)
+
 Advanced Twisted [Concepts](wiki/Advanced-Twisted)
 
 Learn more about the LabRAD [Manager](wiki/Labrad manager)
