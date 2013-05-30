@@ -9,3 +9,10 @@ The server is provides a graphical user interface to view the streaming camera i
 * Requires [pyqtgraph](http://www.pyqtgraph.org/)
 
 * pyqtgraph works faster if there are c and c++ compilers installed on the machine. To get them on Windows, install [MinGW](http://www.mingw.org/). If there are any issues with `stdref.h`, copy the file from`C:\MinGW\lib\gcc\mingw32\4.7.2\include` to `C:\MinGW\include`.
+
+## Version Control
+
+## Version 1.0
+
+* Stable, has basic display and image region selection functionality.
+
