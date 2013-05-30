@@ -4,9 +4,9 @@ Import Signal class
 from labrad.server import Signal
 Create Signal object.
 onEvent = Signal( ID, signal name, data_type)
-#i.e ID = 543617
-#name = 'signal: interesting information acquired'
-#info_type = 'i' for integer data
+\#i.e ID = 543617
+\#name = 'signal: interesting information acquired'
+\#info_type = 'i' for integer data
 Note this has to be done as a global class variable, i.e
 
 class ourserver( LabradServer):
