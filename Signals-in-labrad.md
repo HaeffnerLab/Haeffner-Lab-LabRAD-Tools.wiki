@@ -35,9 +35,9 @@
             reactor.stop()
     cxn = yield connectAsync()
     server = yield cxn.data_vault
-#context = yield cxn.context()
-yield dv.signal__new_dataset(99901)#, context = context)
-yield dv.addListener(listener = printSignal, source = None, ID = 99901)#, context = context)
-print 'now listening'
-reactor.callWhenRunning(connect)
-reactor.run()`
+    #context = yield cxn.context()
+    yield dv.signal__new_dataset(99901)#, context = context)
+    yield dv.addListener(listener = printSignal, source = None, ID = 99901)#, context = context)
+    print 'now listening'
+    reactor.callWhenRunning(connect)
+    reactor.run()
