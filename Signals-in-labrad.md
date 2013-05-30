@@ -1,4 +1,4 @@
-How to emit a signal in a server
+### How to emit a signal in a server
 
     Import Signal class
     from labrad.server import Signal
@@ -15,15 +15,16 @@ How to emit a signal in a server
         ...
     def initServer(self):
         ...
-Call that signal:
-onEvent( data, listeners)
-#i.e data = 34
-#i.e listeners = None if message is sent to everyone listening
-#or  listeners = set(context.ID) to send to a particular listener of that context
-Even if signal requires no parameters, still need to do self.onEvent(None).
-[edit] How to receive a singal in a simple client
+### Call that signal:
+    onEvent( data, listeners)
+    #i.e data = 34
+    #i.e listeners = None if message is sent to everyone listening
+    #or  listeners = set(context.ID) to send to a particular listener of that context
+    Even if signal requires no parameters, still need to do self.onEvent(None).
 
-import labrad
+### How to receive a singal in a simple client
+
+`import labrad
 from labrad.wrappers import connectAsync
 from twisted.internet.defer import inlineCallbacks, returnValue
 from twisted.internet import reactor
@@ -39,4 +40,4 @@ yield dv.signal__new_dataset(99901)#, context = context)
 yield dv.addListener(listener = printSignal, source = None, ID = 99901)#, context = context)
 print 'now listening'
 reactor.callWhenRunning(connect)
-reactor.run()
+reactor.run()`
