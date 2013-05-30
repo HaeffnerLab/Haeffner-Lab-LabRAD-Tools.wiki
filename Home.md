@@ -44,8 +44,6 @@ Node [Server](wiki/Node-Server)
 
 Serial [Server](wiki/Serial-Server)
 
-Data Vault [Server](wiki/Data-Vault-Server)
-
 APT Motor [Server](wiki/APT-Motor-Server)
 
 Andor Server [Server](wiki/Andor-Camera-Server)
