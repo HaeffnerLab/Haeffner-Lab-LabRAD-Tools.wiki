@@ -24,17 +24,17 @@
 
 ### How to receive a singal in a simple client
 
-`import labrad`
-`from labrad.wrappers import connectAsync`
-from twisted.internet.defer import inlineCallbacks, returnValue
-from twisted.internet import reactor
-@inlineCallbacks
-def connect():
-    def printSignal(x,y):
-        print x,y
-        reactor.stop()
-cxn = yield connectAsync()
-server = yield cxn.data_vault
+    import labrad
+    from labrad.wrappers import connectAsync
+    from twisted.internet.defer import inlineCallbacks, returnValue
+    from twisted.internet import reactor
+    @inlineCallbacks
+    def connect():
+        def printSignal(x,y):
+            print x,y
+            reactor.stop()
+    cxn = yield connectAsync()
+    server = yield cxn.data_vault
 #context = yield cxn.context()
 yield dv.signal__new_dataset(99901)#, context = context)
 yield dv.addListener(listener = printSignal, source = None, ID = 99901)#, context = context)
