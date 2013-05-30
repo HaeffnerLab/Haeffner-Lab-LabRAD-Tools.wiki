@@ -24,8 +24,8 @@
 
 ### How to receive a singal in a simple client
 
-`import labrad
-from labrad.wrappers import connectAsync
+`import labrad`
+`from labrad.wrappers import connectAsync`
 from twisted.internet.defer import inlineCallbacks, returnValue
 from twisted.internet import reactor
 @inlineCallbacks
