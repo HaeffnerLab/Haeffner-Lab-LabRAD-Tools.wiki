@@ -58,7 +58,7 @@ GPIB Bus [Server](wiki/GPIB-bus-server)
 
 ## Additional Tips
 
-* Ipython shell provides tab-completion for LabRAD servers and server settings.
+* Ipython shell provides tab completion for LabRAD servers and server settings.
 
 ## Installation
 
