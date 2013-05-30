@@ -12,7 +12,7 @@ The server is provides a graphical user interface to view the streaming camera i
 
 ## Version Control
 
-## Version 1.0
+### Version 1.0
 
 * Stable, has basic display and image region selection functionality.
 
