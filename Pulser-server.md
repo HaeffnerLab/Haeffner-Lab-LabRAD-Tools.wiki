@@ -30,6 +30,11 @@ Switching the frequency on the DDS board takes several microseconds but changing
 
 ### Version Tracking
 
+#### Version 1.17
+
+* Updated test file to match the latest pulse sequence inheritance
+* Plotting works for local coherent channels
+
 #### Version 1.16
 
 * Changed the limits for line triggering offset to (0,15000) \mus. Due to a discrepancy between the real clock and the pulser clock, the maximum is slightly less than 1 / 60 Hz.
