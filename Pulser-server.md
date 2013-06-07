@@ -30,6 +30,12 @@ Switching the frequency on the DDS board takes several microseconds but changing
 
 ### Version Tracking
 
+#### Version 1.20
+
+* new bit file pulser_2013_06_05.bit which fixes bug of not always reprogramming the pulser with a new sequence
+* removed DAC settings
+* extra debugging settings
+
 #### Version 1.17
 
 * Updated test file to match the latest pulse sequence inheritance
