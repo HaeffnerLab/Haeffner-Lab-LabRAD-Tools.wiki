@@ -30,7 +30,7 @@ The combination of manufacturer, product, and serial should uniquely identify ea
 
     ATTRS{serial}=="FTF89AE9",SYMLINK+="mydevice"
 
-After triggering our new udev rule, the Attocube controller will be accessible accessible via ```/dev/mydevice```. One can also specify ```NAME ="ttyUSB10"``` to have a permanent reference.
+After triggering our new udev rule, the device will be accessible accessible via ```/dev/mydevice```. One can also specify ```NAME ="ttyUSB10"``` to have a permanent reference.
 
     $ udevadm trigger
  
