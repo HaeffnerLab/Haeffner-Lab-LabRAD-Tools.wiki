@@ -81,9 +81,7 @@ to state:
 
 ### PyQt 
 
-PyQt is needed for development and execution of graphical applications. To install, one needs to first build SIP. Download SIP ``4.13.3snapshot`` (at the time of writing this) from <http://www.riverbankcomputing.com/software/sip/download>. 
-
-* Currently the released version of SIP/PyQt of 4.13.2 / 4.9.1 don't build on 12.04, so need to use the latest snapshots of the next releases.
+PyQt is needed for development and execution of graphical applications. To install, one needs to first build SIP. Download SIP ``4.14.7`` (at the time of writing this) from <http://www.riverbankcomputing.com/software/sip/download>. 
 
 To install SIP:
 
@@ -93,7 +91,7 @@ To install SIP:
      make
      sudo make install
 
-Download the latest PyQt version (4.9.2 at the time of writing this) from <http://www.riverbankcomputing.co.uk/software/pyqt/download>
+Download the latest PyQt version (4.10.2 at the time of writing this) from <http://www.riverbankcomputing.co.uk/software/pyqt/download>
 
 To install PyQt:
 
