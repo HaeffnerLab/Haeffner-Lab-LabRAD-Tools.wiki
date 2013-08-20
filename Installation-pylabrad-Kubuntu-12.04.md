@@ -39,7 +39,7 @@ Gets the latest source code
     pip install twisted
     cd ~/Downloads
     sudo apt-get install subversion -y
-    svn co https://pylabrad.svn.sourceforge.net/svnroot/pylabrad/trunk pylabrad
+    svn co https://svn.code.sf.net/p/pylabrad/svn/trunk pylabrad
     cd pylabrad
     python setup.py install
 
