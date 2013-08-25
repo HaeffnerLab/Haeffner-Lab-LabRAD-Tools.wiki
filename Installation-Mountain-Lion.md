@@ -22,7 +22,7 @@ Gets the latest source code
 
 ## Additional Packages
 
-In addition to the basic pylabrad installation, the user may want to install scientific processing or graphical python libraries, or drivers. Keep in mind these have to be installed in the virtual environment.
+In addition to the basic pylabrad installation, the user may want to install scientific processing or graphical python libraries, or drivers.
 
 ### numpy
     sudo port install py27-numpy
