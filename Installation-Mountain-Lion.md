@@ -16,7 +16,7 @@ Gets the latest source code
 
     sudo port install py27-twisted
     cd ~/Downloads
-    svn co https://pylabrad.svn.sourceforge.net/svnroot/pylabrad/trunk pylabrad
+    svn co https://svn.code.sf.net/p/pylabrad/svn/trunk pylabrad
     cd pylabrad
     sudo python setup.py install
 
