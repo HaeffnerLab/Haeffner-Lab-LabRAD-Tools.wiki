@@ -41,7 +41,7 @@ Follow instructions:
     http://code.google.com/p/qutip/
     
 ### pyserial
-    pip install py27-serial
+    sudo port install py27-serial
 
 ### PyQt 
 
