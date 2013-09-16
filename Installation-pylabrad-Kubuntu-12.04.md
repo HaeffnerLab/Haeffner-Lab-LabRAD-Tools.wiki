@@ -105,7 +105,7 @@ To install PyQt:
 
 #### Opal Kelly API
 
-First, copy and extract the ``FrontPanelUSB-FC15-64-4.0.3.tgz``: (use the 32 bit version if the appropriate)
+First, copy and extract the ``FrontPanelUSB-FC15-64-4.0.3.tgz`` from the CD that came with the FPGA (use the 32 bit version if appropriate):
 
     tar -xvzf FrontPanelUSB-FC15-64-4.0.3.tgz
 
