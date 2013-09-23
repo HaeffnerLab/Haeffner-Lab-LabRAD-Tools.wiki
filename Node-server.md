@@ -24,6 +24,8 @@ If a server appears among the available servers, it can be launched with the met
     start()
 
 
+In order to easily start all of the required servers, one could use a simple LabRAD script. For an example, see ``/Clients/NodeClient-global.py``
+
 ## Caveats
 
 There is an error message on startup .``Could not flatten 'LABRADNODE' to _``. This is a known bug and does not harm the functionality in any way.
