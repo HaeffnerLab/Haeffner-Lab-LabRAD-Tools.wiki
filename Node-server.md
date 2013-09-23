@@ -2,6 +2,13 @@
 
 An advanced experiment requires use of multiple concurrently running LabRAD servers. To help manage the complexity, it is convenient to be able to easily start all of the required servers and to be able to restart or stop them. This functionality is provided by the node server. One node server should run on every computer used in the experiment, facilitating starting and stopping other servers running on that machine.
 
+## Starting the node
+
+The node server is started with the command
+    twistd -n labradnode
+
+ 
+
 
 ## Server Header
 
