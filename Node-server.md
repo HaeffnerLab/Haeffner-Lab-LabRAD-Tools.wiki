@@ -9,6 +9,10 @@ The node server is started with the command
     twistd -n labradnode
 
 Then the node server should then appear in the list of running servers of the Manager. The node server should never need to be restarted. Even if the Manager is restarted, the node server will reconnect automatically.
+
+# Using the node server
+
+
  
 ## Server Header
 
