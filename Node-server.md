@@ -1,3 +1,8 @@
+# Introduction
+
+An advanced experiment requires use of multiple concurrently running LabRAD servers. It would be convenient to be able to start all of the required servers simultaneously and be able to selectively restart or stop them. This functionality is provided by the node server. One node server should run on every computer used in the experiment, facilitating starting and stopping other servers running on that machine.
+
+
 ## Server Header
 
 ...
