@@ -28,7 +28,7 @@ In order to easily start all of the required servers, one could use a simple Lab
 
 # Node Header
 
-The node header is a text entry that provides the node with the information about the server including how the server can be launched. For an example of a node header, see the ``/serialdevices/serial_server.py``.
+The node header is a text entry that provides the node with the information about the server including how the server can be launched. For an example of a node header, see the ``/serialdevices/serial_server.py``. A detailed description of the node header is provided in ``site-packages/labrad/node/launchable-server.ini``.
 
 ## Caveats
 
