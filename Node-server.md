@@ -28,7 +28,7 @@ In order to easily start all of the required servers, one could use a simple Lab
 
 # Node Header
 
-When the node server scans among the the files of 
+The node header is a text entry that provides the node with the information about the server including how the server can be launched. For an example of a node header, see the ``/serialdevices/serial_server.py``.
 
 ## Caveats
 
