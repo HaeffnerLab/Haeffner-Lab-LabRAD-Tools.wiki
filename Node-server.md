@@ -12,7 +12,7 @@ Then the node server should then appear in the list of running servers of the Ma
 
 # Using the node server
 
-First, we need to provide the node server with a list of directories to scan for launchable servers.The list of scanned directories for each node is set list of strings in the Registry under the key ``directories`` in ``/Node/node-name/``. The Node Server looks for launchable servers by scanning a list of directories from ``.ini`` files and any ``.py`` files containing the expected node header. 
+First, we need to provide the node server with a list of directories to scan for launchable servers.The list of scanned directories for each node is set list of strings in the Registry under the key ``directories`` in ``/Node/node-name/``. The Node Server looks for launchable servers by scanning a list of directories from ``.ini`` files and any ``.py`` files containing the expected node header. These are the default scanned extensions and may also be changed in the registry.
 
 The list of launchable servers can be checked by calling.
 
@@ -25,6 +25,10 @@ If a server appears among the available servers, it can be launched with the met
 
 
 In order to easily start all of the required servers, one could use a simple LabRAD script. For an example, see ``/Clients/NodeClient-global.py``
+
+# Node Header
+
+When the node server scans among the the files of 
 
 ## Caveats
 
