@@ -15,9 +15,9 @@ where common is the cloned Haeffner-Lab-LabRAD-Tools repository and experiment_n
 
     import common.folder.file
 
-To achieve this, add the LabRAD directory to ``PYTHONPATH`` in the same way as described in [here](https://github.com/djgorman/Haeffner-Lab-LabRAD-Tools/wiki/Environmental-Variables)
+To achieve this, add the LabRAD directory to ``PYTHONPATH`` in ``/etc/.bashrc`` on Linux or Mac.
 
-    PYTHONPATH=$HOME/LabRAD/:$PYTHONPATH
+    export PYTHONPATH=$HOME/LabRAD/:$PYTHONPATH
 
 ## LabRAD Registry
 
