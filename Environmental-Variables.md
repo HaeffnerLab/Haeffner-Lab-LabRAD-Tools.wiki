@@ -12,14 +12,6 @@ The port can also be specified, but we only use the default. Changing the port w
 
 * LABRADPORT=7682
 
-The file ``__init__.py`` is an empty file that indicates it's in a package. This allows for easy import of files from either directory using:
-
-    import common.folder.file
-
-To achieve this, add the LabRAD directory to ``PYTHONPATH`` in ``~/.bashrc``, i.e
-
-    export PYTHONPATH=$HOME/LabRAD/:$PYTHONPATH
-
 ### Windows 7
 
 Navigate to ``Control Panel\System and Security\System``. Then add the variables with ``Advanced system settings->Environment variables``
