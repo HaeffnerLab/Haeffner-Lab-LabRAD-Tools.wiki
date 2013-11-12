@@ -4,7 +4,7 @@ The Switch Control GUI lets the user control the TTL channels of the [Pulser](ht
 
 # Configuration
 
-The first time the client is launched, it will display all of the available TTL channels. The list of channels to display can be provided in the [Registry](https://github.com/djgorman/Haeffner-Lab-LabRAD-Tools/wiki/Registry-Server) in ```/Clients/Switch Control/display_channels```. The order of the displayed channels can also be changed here.
+The first time the client is launched, it will display all of the available TTL channels. The list of channels to display can be provided in the [Registry](https://github.com/djgorman/Haeffner-Lab-LabRAD-Tools/wiki/Registry-Server) in ```/Clients/Switch Control/display_channels```. The order of the displayed channels can also be changed there.
 
 ### Version Tracking
 
