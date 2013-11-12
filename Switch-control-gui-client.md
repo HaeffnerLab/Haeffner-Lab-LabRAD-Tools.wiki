@@ -10,4 +10,4 @@ The first time the client is launched, it will display all of the available TTL 
 
 #### Version 1.0
 
-Loads settings from the registry instead of a locally stored file.
+Loads settings from the registry instead of a locally stored file. Please delete the separate configuration files.
