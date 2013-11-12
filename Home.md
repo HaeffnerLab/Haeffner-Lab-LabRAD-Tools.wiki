@@ -44,6 +44,8 @@ Switch Control [Client](wiki/Switch-Control-Gui-Client)
 
 Node [Server](wiki/Node-Server)
 
+Registry [Server](wiki/Registry-Server)
+
 Serial [Server](wiki/Serial-Server)
 
 APT Motor [Server](wiki/APT-Motor-Server)
