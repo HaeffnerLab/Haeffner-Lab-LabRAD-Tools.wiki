@@ -18,6 +18,12 @@ To start using the repository in a given directory:
 
 ### Advanced Git Commands
 
-Delete a remote branch
+#### Delete a remote branch
 
     git push origin :branch
+
+#### View changes side-by-side
+
+    git difftool
+
+For more see the [reference](https://www.kernel.org/pub/software/scm/git/docs/git-difftool.html).
