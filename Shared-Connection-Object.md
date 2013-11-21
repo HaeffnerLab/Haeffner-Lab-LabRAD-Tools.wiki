@@ -13,4 +13,14 @@ First, the asynchronous client has to important the connection object, and then 
         self.cxn = connection()
         yield self.cxn.connect()
 
+Then it is necessary to acquire a unique connect [context](wiki/Labrad-Contexts).
+
+    self.context = yield self.cxn.context()
+
+Then can get access to any available server, and use that server in the acquired context:
+
+    server = yield self.cxn.get_server('Server Name')
+    yield server.method(..., context = self.context)
+
+
     
