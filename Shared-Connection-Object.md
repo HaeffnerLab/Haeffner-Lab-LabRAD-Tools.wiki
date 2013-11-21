@@ -22,5 +22,14 @@ Then can get access to any available server, and use that server in the acquired
     server = yield self.cxn.get_server('Server Name')
     yield server.method(..., context = self.context)
 
+One can easily use the connection object to specify any action to be taken when given server connects or disconnects.
 
+    def on_connect(self):
+        print 'connected'
+
+    def on_disconnect(self):
+        print 'disconnected'
+
+    self.cxn.add_on_connect('Server Name', self.on_connect)
+    self.cxn.add_on_disconnected('Server Name', self.on_disconnect)
     
