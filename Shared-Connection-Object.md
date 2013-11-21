@@ -38,5 +38,5 @@ One can easily use the connection object to specify any action to be taken when 
 ### Version 1.0
 
 * No longer needs the local configuration file. ```connection_config.py``` should be deleted.
-* New methods for access to the servers: ```self.get_server('name')```, ```self.add_on_connect```, ```self.add_on_disconnect```
+* New methods for access to the servers: ```self.get_server```, ```self.add_on_connect```, ```self.add_on_disconnect```
     
