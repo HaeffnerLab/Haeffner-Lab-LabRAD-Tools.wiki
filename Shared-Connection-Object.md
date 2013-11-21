@@ -1,1 +1,1 @@
-not blank
+The shared connection object allows multiple asynchronous clients to share a single connection to the manager. The clients work in their own unique contexts, maintaining complete independence.  
