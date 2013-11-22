@@ -81,3 +81,8 @@ Additional installation of lab-specific [settings](wiki/Lab-Installation)
 ## Development with Git
 
 [Git Instructions](wiki/Git-Instructions)
+
+## List of projects
+
+* Convert all GUIs to use the shared connection object
+* Replace multiplexer configuration file with registry configuration
