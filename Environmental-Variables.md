@@ -18,7 +18,7 @@ Navigate to ``Control Panel\System and Security\System``. Then add the variables
 
 ### Ubuntu
 
-These variables are added to ``/etc/environment/`` to make them global or to ``~/.pam_environment`` to make them specific to a given user.
+These variables are added to ``/etc/environment/`` to make them global or to ``~/.pam_environment`` to make them specific to a given user. You may need to restart for these changes to take effect.
 
 ### Mac OS X 10.8 Mountain Lion
 
