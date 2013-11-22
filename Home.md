@@ -86,3 +86,4 @@ Additional installation of lab-specific [settings](wiki/Lab-Installation)
 
 * Convert all GUIs to use the shared connection object
 * Replace multiplexer configuration file with registry configuration
+* Improved grapher
