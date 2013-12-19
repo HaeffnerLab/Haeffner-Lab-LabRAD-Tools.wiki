@@ -66,7 +66,7 @@ Framework:
 * GPIB Bus [Server](wiki/GPIB-bus-server)
 * GPIB Device Manager
 
-Devices:
+Device Servers:
 * Agilent 33220A
 * Agilent E3633A
 * Agilent N5747A
@@ -77,7 +77,6 @@ Devices:
 * Tektronix TDS2014C
 * Tektronix TDS1002B
 * Thorlabs PM100A
-
 * Rigol DG4062 Server
 
 
