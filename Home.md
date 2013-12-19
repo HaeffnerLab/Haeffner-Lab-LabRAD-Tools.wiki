@@ -60,6 +60,8 @@ Multiplexer [Server](wiki/Multiplexer-Server)
 
 Data Vault [Server](wiki/Data-Vault-server)
 
+### GPIB Servers
+
 GPIB Bus [Server](wiki/GPIB-bus-server)
 
 ## Additional Tips
