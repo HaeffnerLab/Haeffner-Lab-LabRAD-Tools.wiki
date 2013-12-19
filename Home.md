@@ -64,8 +64,20 @@ Data Vault [Server](wiki/Data-Vault-server)
 
 Framework:
 * GPIB Bus [Server](wiki/GPIB-bus-server)
+* GPIB Device Manager
 
 Devices:
+* Agilent 33220A
+* Agilent E3633A
+* Agilent N5747A
+* Keithley 2100
+* Keithley 2110
+* Rigol DG4062
+* Rohde&Schwarz SMB100A
+* Tektronix TDS2014C
+* Tektronix TDS1002B
+* Thorlabs PM100A
+
 * Rigol DG4062 Server
 
 
