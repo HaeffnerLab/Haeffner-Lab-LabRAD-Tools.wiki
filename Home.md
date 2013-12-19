@@ -77,8 +77,6 @@ Device Servers:
 * Tektronix TDS2014C
 * Tektronix TDS1002B
 * Thorlabs PM100A
-* Rigol DG4062 Server
-
 
 ## Additional Tips
 
