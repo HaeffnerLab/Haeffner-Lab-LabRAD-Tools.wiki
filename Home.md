@@ -60,9 +60,12 @@ Multiplexer [Server](wiki/Multiplexer-Server)
 
 Data Vault [Server](wiki/Data-Vault-server)
 
-### GPIB Servers
+**GPIB Servers** 
 
-GPIB Bus [Server](wiki/GPIB-bus-server)
+Framework:
+* GPIB Bus [Server](wiki/GPIB-bus-server)
+Devices:
+* Rigol DG4062 Server
 
 ## Additional Tips
 
