@@ -66,7 +66,8 @@ Framework:
 * GPIB Bus [Server](wiki/GPIB-bus-server)
 
 Devices:
-* Rigol DG4062 [Server](wiki/gpib-rigol-dg4062-server)
+* Rigol DG4062 Server
+
 
 ## Additional Tips
 
