@@ -47,6 +47,11 @@ Follow instructions:
 
     sudo port install py27-pyqt4
 
+### Pip
+
+    sudo port install py27-pip
+
+
 ### treedict
 
     sudo pip-2.7 install treedict
