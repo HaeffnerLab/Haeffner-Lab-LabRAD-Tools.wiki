@@ -26,7 +26,7 @@ Writing GUI Clients [Guidelines](wiki/Writing-Gui-Clients-Guidelines)
 
 Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-(Basic\))
 
-##Topics ##:
+##Topics:
 
 * better introduction in one place
 * @setting, description for variables, upper/lower case
