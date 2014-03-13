@@ -28,6 +28,7 @@ Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-(Basic\))
 
 **Confusing items**:
 
+* @setting, description for variables, upper/lower case
 * @inlinecallbacks
 * yield
 * context
