@@ -33,6 +33,8 @@ Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-(Basic\))
 * @inlinecallbacks
 * yield
 * context
+* how to write pulse sequences
+* how to write experiments
 
 ## Client Descriptions
 
