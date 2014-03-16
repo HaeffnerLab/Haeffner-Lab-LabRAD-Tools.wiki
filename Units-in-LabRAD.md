@@ -9,6 +9,7 @@ The specification of units accomplishes multiple goals. First, it provides a san
 Units in pylabrad can be accessed in labrad.untis. WithUnit allows to attach units to floating point and complex numbers. 
 
     >>>from labrad.units import WithUnit
+    >>>import labrad.units as U
  
  Let's create our first value of 2 seconds.
 
