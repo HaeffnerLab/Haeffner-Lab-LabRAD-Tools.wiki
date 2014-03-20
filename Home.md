@@ -35,6 +35,7 @@ Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-(Basic\))
 * context
 * how to write pulse sequences
 * how to write experiments
+* multi-computer setup
 
 ## Client Descriptions
 
