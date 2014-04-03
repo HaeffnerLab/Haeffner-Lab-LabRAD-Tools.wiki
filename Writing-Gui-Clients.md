@@ -5,13 +5,14 @@ This page describes how to write GUI clients using the PyQt4 Python library. We 
 LabRAD is built on top of the twisted Python library. Within twisted, the timing of all events is controlled by an event loop called a [reactor](http://twistedmatrix.com/documents/12.3.0/core/howto/reactor-basics.html). Similarly to twisted, PyQt has its own reactor to control the timing graphical events. For the two libraries to work together, the two event loops must be combined. This is done with a freely available [qt4reactor](https://github.com/ghtdak/qtreactor/blob/master/qt4reactor.py) as follows:
 ```python
 from twisted.internet.defer import inlineCallbacks
+from PyQt4 import QtGui
 
 class sampleWidget(QtGui.QWidget):
     def __init__(self, reactor, parent=None):
         super(sampleWidget, self).__init__(parent)
         self.reactor = reactor
         self.connect()
-        
+
     @inlineCallbacks
     def connect(self):
         from labrad.wrappers import connectAsync
