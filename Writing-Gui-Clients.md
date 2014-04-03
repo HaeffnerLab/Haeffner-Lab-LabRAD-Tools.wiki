@@ -32,7 +32,7 @@ As seen in the example, we first create ``Application`` instance and then import
 
 The created ``sampleWidget`` inherits from the ``QWidget`` class. When constructing ``sampleWidget``, we pass the twisted reactor. This way the widget will know to stop the reactor when it's closed and ``closeEvent`` method is executed. The example also shows the ``connect`` method, which creates an asynchronous connection to the manager. The syntax is the same as while writing servers: use ``yield`` keyword to wait for deferred methods to return a value, and ``@inlineCallbacks`` decorates when yielding.
 
-It is important to run ``qt4reactor.install()`` before ever importing the twisted reactor. Otherwise, we will get an error **Reactor already installed**. Note that the twisted reactor is imported whenever we import any other LabRAD classes i.e ``from labrad.units import WithUnit``. To avoid the error, all of such imports must be done after ``qt4reactor.install()``.
+It is important to run ``qt4reactor.install()`` before ever importing the twisted reactor. Otherwise, we will get an error **reactor already installed**. Note that the twisted reactor is imported whenever we import any other LabRAD classes i.e ``from labrad.units import WithUnit``. To avoid the error, all of such imports must be done after ``qt4reactor.install()``. (advanced: the twisted reactor is installed inside ``__init__.py`` within the LabRAD directory. Probably there is no reason to need for it to be automatically imported when accessing WithUnit).
 
 
 [guidelines](Writing-gui-clients-guidelines)
