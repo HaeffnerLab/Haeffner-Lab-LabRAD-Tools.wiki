@@ -24,8 +24,8 @@ if __name__=="__main__":
     import qt4reactor
     qt4reactor.install()
     from twisted.internet import reactor
-    pmtWidget = pmtWidget(reactor)
-    pmtWidget.show()
+    widget = sampleWidget(reactor)
+    widget.show()
     reactor.run()
 ```
 
