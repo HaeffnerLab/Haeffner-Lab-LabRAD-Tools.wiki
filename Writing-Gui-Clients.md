@@ -28,7 +28,7 @@ if __name__=="__main__":
     widget.show()
     reactor.run()
 ```
-
+As seen in the example, we first create ``Application`` instance and then import and install the ``qt4reactor``, which integrates twisted into the Qt mainloop. Only after this is done, we can import the twisted reactor, create the widget, show it and then start the reactor.
 
 ## Reactor already installed error
 [guidelines](Writing-gui-clients-guidelines)
