@@ -2,7 +2,7 @@
 This page describes how to write GUI clients using the PyQt4 Python library. We assume some familiarity with PyQt, please see this [tutorial](http://zetcode.com/gui/pyqt4/) for an excellent introduction for writing PyQt programs. We explain how to create a LabRAD client that encompasses a graphical user interface containing, buttons, spinboxes, dropdown menus, and any other PyQt widgets. The created clients are similar to scripts in that they interface with a server and are able to execute server settings in response to user action i.e pressing a button. In addition, GUI clients are able subscribe to signals from the server and act in response to these signals being emitted. For these reasons, GUI clients are referred to as asynchronous clients.
 
 # First Client
-LabRAD is built on top of the twisted Python library. In twisted, the timing of all events is controlled by an event loop called a [reactor](http://twistedmatrix.com/documents/12.3.0/core/howto/reactor-basics.html). Similarly to twisted, PyQt has its own reactor to control the timing graphical events. For the two libraries to work together, the two event loops must be combined. This is done with a freely available [qt4reactor](https://github.com/ghtdak/qtreactor/blob/master/qt4reactor.py) as follows:
+LabRAD is built on top of the twisted Python library. Within twisted, the timing of all events is controlled by an event loop called a [reactor](http://twistedmatrix.com/documents/12.3.0/core/howto/reactor-basics.html). Similarly to twisted, PyQt has its own reactor to control the timing graphical events. For the two libraries to work together, the two event loops must be combined. This is done with a freely available [qt4reactor](https://github.com/ghtdak/qtreactor/blob/master/qt4reactor.py) as follows:
 ```python
 from twisted.internet.defer import inlineCallbacks
 
@@ -29,7 +29,7 @@ if __name__=="__main__":
     widget.show()
     reactor.run()
 ```
-As seen in the example, we first create ``Application`` instance and then import and install the ``qt4reactor``, which integrates twisted into the Qt mainloop. Only after this is done, we can import the twisted reactor, create the widget, show it and then start the reactor.
+As seen in the example, we first create a ``QApplication`` instance and then import and install the ``qt4reactor``, which integrates twisted into the Qt mainloop. Only after this is done, we can import the twisted reactor, create the widget, show it and then start the reactor.
 
 The created ``sampleWidget`` inherits from the ``QWidget`` class. When constructing ``sampleWidget``, we pass the twisted reactor. This way the widget will know to stop the reactor when it's closed and ``closeEvent`` method is executed. The example also shows the ``connect`` method, which creates an asynchronous connection to the manager. The syntax is the same as while writing servers: use ``yield`` keyword to wait for deferred methods to return a value, and ``@inlineCallbacks`` decorators when yielding.
 
