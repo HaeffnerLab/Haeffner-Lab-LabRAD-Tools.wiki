@@ -41,5 +41,8 @@ It is important to run ``qt4reactor.install()`` before ever importing the twiste
 
 The twisted reactor is installed inside ``__init__.py`` within the LabRAD directory. Probably there is no reason to need for it to be automatically imported when accessing WithUnit.
 
+# Connecting Layout
+
+# Signaling
 
 [guidelines](Writing-gui-clients-guidelines)
