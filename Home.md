@@ -1,42 +1,8 @@
-# LabRAD Guide
+# LabRAD Haeffner Lab
 
 ## Introduction
 
-[LabRAD](http://en.wikipedia.org/wiki/LabRAD) is an open source experimental control software developed by John Martinis [group](http://web.physics.ucsb.edu/~martinisgroup/software.shtml) at UCSB.  It was designed to be modular in order to scale well to deal with the complexity of modern quantum computing experiments. The software is broadly applicable beyond quantum computing efforts and is compatible with all major operating systems. You can read more about the LabRAD in the developer's [introduction](http://sourceforge.net/apps/trac/labrad/wiki) and a [thesis](http://web.physics.ucsb.edu/~martinisgroup/theses/Ansmann2009.pdf) describing the ideas. The developer's code in maintained in separate repositories for [LabRAD manager](http://sourceforge.net/projects/labrad/?source=directory), [pylabrad sourceforge](http://sourceforge.net/projects/pylabrad/?source=recommended) along with a [guide](http://sourceforge.net/apps/trac/pylabrad/) for writing servers and clients in python, [pylabrad git](https://github.com/maffoo/pylabrad), [LabRAD Modules](http://sourceforge.net/projects/labradmodules/?source=recommended) and [LabRAD for Delphi](http://sourceforge.net/projects/labrad4delphi/?source=recommended).
-
-## Quick Start
-
-* Follow the installation [instructions](wiki/#installation) below.
-
-* Check the installed [Version](wiki/Check-Version)
-
-* Start using [node](wiki/Node-Server) server to launch other servers 
-
-## Tutorial
-
-How to use [Units](wiki/Units-in-LabRAD)
-
-How to use [Signals](wiki/Signals-in-LabRAD)
-
-Advanced Twisted [Concepts](wiki/Advanced-Twisted)
-
-Learn more about the LabRAD [Manager](wiki/Labrad manager)
-
-Writing GUI [Clients](wiki/Writing-Gui-Clients)
-
-Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-(Basic\))
-
-##Topics:
-
-* better introduction in one place
-* @setting, description for variables, upper/lower case
-* @inlinecallbacks
-* yield
-* context
-* how to write pulse sequences
-* how to write experiments
-* multi-computer setup
-* list of other groups using LabRAD
+This wiki is for describing LabRAD clients and servers that are specific to our lab. Please refer to the general](https://github.com/LabRAD/LabRAD/wiki) wiki that is shared with other labs for instructions, guides, installation etc.
 
 ## Client Descriptions
 
