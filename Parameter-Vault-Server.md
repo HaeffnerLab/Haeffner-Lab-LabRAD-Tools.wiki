@@ -32,7 +32,7 @@ The parameters are initially retrieves from the Registry. The directory is set w
 
 * **Bool**
 
-* ***Selection Simple***
+* **Selection Simple**
 
 ## Version Control
 
