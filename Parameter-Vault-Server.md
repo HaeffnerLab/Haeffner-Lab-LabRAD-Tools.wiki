@@ -20,9 +20,15 @@ The parameters are initially retrieves from the Registry. The directory is set w
 
 ## Supported types
 
+* **Bool**. Stores a boolean value, the syntax is ('bool', False).
+
+* **String**. Stores a string, the syntax is ('string', 'hello').
+
 * **Parameter**. This is a general value with units. The syntax is  ```('parameter', [Value(60.0, 'MHz'), Value(100.0, 'MHz'), Value(80.0, 'MHz')])```. The list is of the form ```[min, max, current_value]```.
 
 * **Scan**. Represents a scan over a parameter. tHe syntax is ```('scan', ([Value(-60.0, 'MHz'), Value(140.0, 'MHz')], (Value(-28.85, 'MHz'), Value(-28.65, 'MHz'), 21)))```, where the list is in the form ```[min, max]``` and the tuple is ```(starting_value, stopping_value, number_of_steps)```. 
+
+* **Duration Bandwidth** ```('duration_bandwidth', [Value(0.0, 'us'), Value(100000.0, 'us'), Value(30.0, 'us')])```
 
 * **Line Selection**. ```('line_selection',
  ('S-1/2D-5/2',
@@ -30,15 +36,11 @@ The parameters are initially retrieves from the Registry. The directory is set w
 
 * **Spectrum Sensitivity** ```('spectrum_sensitivity', (Value(60.0, 'kHz'),  Value(2.0, 'kHz'),  Value(70.0, 'us'),  Value(-17.0, 'dBm')))```
 
-* **String** ('string', 'hello')
-
-* **Bool** ('bool', False)
-
 * **Selection Simple** ```('selection_simple', ('normal', ['custom', 'normal', 'fine', 'ultimate']))```
 
 * **Sideband Selection** ```('sideband_selection', [0, 0, 0, 0])```
 
-* **Duration Bandwidth** ```('duration_bandwidth', [Value(0.0, 'us'), Value(100000.0, 'us'), Value(30.0, 'us')])```
+
 
 ## Version Control
 
