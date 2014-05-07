@@ -20,6 +20,7 @@ The parameters are initially retrieves from the Registry. The directory is set w
 
 * Parameter. This is a general value with units. The syntax is  ```('parameter', [Value(60.0, 'MHz'), Value(100.0, 'MHz'), Value(80.0, 'MHz')])```. The list is of the form ```[min, max, current_value]```.
 
+* Scan. Represents a scan over a parameter. tHe syntax is ```('scan', ([Value(-60.0, 'MHz'), Value(140.0, 'MHz')], (Value(-28.85, 'MHz'), Value(-28.65, 'MHz'), 21)))```. where the list is in the form ```[min, max]``` and the tuple is ```(starting_value, stopping_value, number_of_steps)```. 
 
 ## Version Control
 
