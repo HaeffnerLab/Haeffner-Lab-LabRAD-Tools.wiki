@@ -4,7 +4,9 @@ We use the Parameter Vault server to retrieve and set experimental parameters. T
 
 * Notification when any parameter is changed. (Registry only emits signals when a parameter in the same directory is changed).
 
-* Support for bounds-checking for set parameters, including for custom parameter types (scan, selection etc.). For example this will disallow setting a voltage to an unreasonably high value.
+* Custom parameter types (scan, selection etc).
+
+* Support for bounds-checking for set parameters, including for custom parameter types. For example this will disallow ever setting a voltage to an unreasonably high value.
 
 * Easy grouping of parameters by collection. For example all of Doppler cooling frequencies and amplitudes are stored together in the DopplerCooling collection.
 
