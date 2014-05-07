@@ -14,8 +14,6 @@ DDS Control [Client](wiki/DDS-Control-Gui-Client)
 
 ## Server Descriptions
 
-Node [Server](wiki/Node-Server)
-
 Registry [Server](wiki/Registry-Server)
 
 Serial [Server](wiki/Serial-Server)
