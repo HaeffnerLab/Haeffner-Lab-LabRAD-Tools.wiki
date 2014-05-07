@@ -24,17 +24,21 @@ The parameters are initially retrieves from the Registry. The directory is set w
 
 * **Scan**. Represents a scan over a parameter. tHe syntax is ```('scan', ([Value(-60.0, 'MHz'), Value(140.0, 'MHz')], (Value(-28.85, 'MHz'), Value(-28.65, 'MHz'), 21)))```, where the list is in the form ```[min, max]``` and the tuple is ```(starting_value, stopping_value, number_of_steps)```. 
 
-* **Line Selection***. ```('line_selection',
+* **Line Selection**. ```('line_selection',
  ('S-1/2D-5/2',
   [('S+1/2D+3/2', 'S+1/2D+3/2'), ('S-1/2D+1/2', 'S-1/2D+1/2'), ('S-1/2D-5/2', 'carrier -1/2-5/2'), ('S-1/2D-1/2', 'carrier -1/2-1/2'), ('S+1/2D-1/2', 'S+1/2D-1/2'), ('S+1/2D-3/2', 'OP'), ('S+1/2D+5/2', 'S+1/2D+5/2'), ('S-1/2D+3/2', 'Right OP'), ('S-1/2D-3/2', 'S-1/2D-3/2'), ('S+1/2D+1/2', 'S+1/2D+1/2')]))```.
 
-* **Spectrum Sensitivity**
+* **Spectrum Sensitivity** ```('spectrum_sensitivity', (Value(60.0, 'kHz'),  Value(2.0, 'kHz'),  Value(70.0, 'us'),  Value(-17.0, 'dBm')))```
 
-* **String**
+* **String** ('string', 'hello')
 
-* **Bool**
+* **Bool** ('bool', False)
 
-* **Selection Simple**
+* **Selection Simple** ```('selection_simple', ('normal', ['custom', 'normal', 'fine', 'ultimate']))```
+
+* **Sideband Selection** ```('sideband_selection', [0, 0, 0, 0])```
+
+* **Duration Bandwidth** ```('duration_bandwidth', [Value(0.0, 'us'), Value(100000.0, 'us'), Value(30.0, 'us')])```
 
 ## Version Control
 
