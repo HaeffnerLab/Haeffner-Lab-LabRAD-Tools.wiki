@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This wiki is for describing LabRAD clients and servers that are specific to our lab. Please refer to the general](https://github.com/LabRAD/LabRAD/wiki) wiki that is shared with other labs for instructions, guides, installation etc.
+This wiki is for describing LabRAD clients and servers that are specific to our lab. Please refer to the [Collaborative LabRAD](https://github.com/LabRAD/LabRAD/wiki) wiki that is shared with other labs for instructions, guides, installation etc.
 
 ## Client Descriptions
 
