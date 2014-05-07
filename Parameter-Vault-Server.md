@@ -1,9 +1,9 @@
-# Introduction
+## Introduction
 
-# Supported types
+## Supported types
 
-# Version Control
+## Version Control
 
-# Version 2.0
+### Version 2.0
 
 * Stable.
