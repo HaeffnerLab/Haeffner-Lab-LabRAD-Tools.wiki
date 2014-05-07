@@ -28,6 +28,8 @@ Multiplexer [Server](wiki/Multiplexer-Server)
 
 Data Vault [Server](wiki/Data-Vault-server)
 
+Parameter Vault [Server](wiki/Parameter-Vault-Server)
+
 **GPIB Servers** 
 
 Framework:
