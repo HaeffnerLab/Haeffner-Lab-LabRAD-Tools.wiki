@@ -10,6 +10,10 @@ We use the Parameter Vault server to retrieve and set experimental parameters. T
 
 When the Parameter Vault starts, the parameters are loaded from the Registry. Then over the course of the experiments we interact with Parameter Vault to modify them. When the servers exits, the parameters are saved back to the Registry. The interaction with the Parameter Vault is primarily graphical through the ScriptScanner interface. That interface automatically creates appropriate GUIs to modify the stored parameter types.
 
+## Registry Saving
+
+The parameters are initially retrieves from the Registry. The directory is set with ```registryDirectory``` list in the server to be ```['','Servers', 'Parameter Vault']```. In that path, any folder will become a collection of the parameters that are stored inside. The parameters are stored as key-value pairs where key is the name of the parameter and value is a tuple in the form (parameterType, value). Here parameterType is a string e.g 'parameter' or 'scan' and value is the corresponding parameter value.
+
 ## Supported types
 
 ## Version Control
