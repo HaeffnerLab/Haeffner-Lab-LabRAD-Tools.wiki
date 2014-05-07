@@ -37,7 +37,7 @@ The parameters are initially retrieves from the Registry. The directory is set w
 * **Spectrum Sensitivity**. Describes conditions to measure the line spectrum e.g ```('spectrum_sensitivity', (Value(60.0, 'kHz'),  Value(2.0, 'kHz'),  Value(70.0, 'us'),  Value(-17.0, 'dBm')))```. The syntax is in the form ```(range, step_size, excitation_duration, excitation_power)```.
 
 * **Line Selection**. Selects the carrier transition e.g ```('line_selection',
- ('S-1/2D-5/2',  [('S+1/2D+3/2', 'S+1/2D+3/2'), ('S-1/2D+1/2', 'S-1/2D+1/2'), ('S-1/2D-5/2', 'carrier -1/2-5/2'), ('S-1/2D-1/2', 'carrier -1/2-1/2'), ('S+1/2D-1/2', 'S+1/2D-1/2'), ('S+1/2D-3/2', 'OP'), ('S+1/2D+5/2', 'S+1/2D+5/2'), ('S-1/2D+3/2', 'Right OP'), ('S-1/2D-3/2', 'S-1/2D-3/2'), ('S+1/2D+1/2', 'S+1/2D+1/2')]))```.
+ ('S-1/2D-5/2',  [('S+1/2D+3/2', 'S+1/2D+3/2'), ('S-1/2D+1/2', 'S-1/2D+1/2'), ('S-1/2D-5/2', 'carrier -1/2-5/2'), ('S-1/2D-1/2', 'carrier -1/2-1/2'), ('S+1/2D-1/2', 'S+1/2D-1/2'), ('S+1/2D-3/2', 'OP'), ('S+1/2D+5/2', 'S+1/2D+5/2'), ('S-1/2D+3/2', 'Right OP'), ('S-1/2D-3/2', 'S-1/2D-3/2'), ('S+1/2D+1/2', 'S+1/2D+1/2')]))```. The first element is the current selection. The list is in the form ```[(transition, nickname)]```.
 
 ## Version Control
 
