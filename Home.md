@@ -56,17 +56,7 @@ Device Servers:
 
 ## Installation
 
-Install pylabrad on: [Kubuntu 12.04](wiki/Installation-pylabrad-Kubuntu-12.04)
-
-Install pylabrad on: [Mac OS X 10.8 Mountain Lion](wiki/Installation-Mountain-Lion)
-
-Install pylabrad on: [Windows 7](wiki/Installation-Windows-7)
-
-Set up the [Environmental Variables](wiki/Environmental-Variables)
-
 Additional installation of lab-specific [settings](wiki/Lab-Installation)
-
-## Development with Git
 
 [Git Instructions](wiki/Git-Instructions)
 
@@ -74,4 +64,5 @@ Additional installation of lab-specific [settings](wiki/Lab-Installation)
 
 * Convert all GUIs to use the shared connection object
 * Replace multiplexer configuration file with registry configuration
+* Multiplexer server should use cdll
 * Improved grapher
