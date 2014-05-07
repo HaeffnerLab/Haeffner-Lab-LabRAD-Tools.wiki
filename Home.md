@@ -6,8 +6,6 @@ This wiki is for describing LabRAD clients and servers that are specific to our 
 
 ## Client Descriptions
 
-Semahpore [Client](wiki/Semahpore-Client)
-
 Drift Tracker Gui [Client](wiki/Drift-Tracker-Gui-Client)
 
 Switch Control [Client](wiki/Switch-Control-Gui-Client)
