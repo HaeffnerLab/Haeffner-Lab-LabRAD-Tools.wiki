@@ -18,6 +18,9 @@ The parameters are initially retrieves from the Registry. The directory is set w
 
 ## Supported types
 
+* Parameter
+
+
 ## Version Control
 
 ### Version 2.0
