@@ -18,7 +18,7 @@ The parameters are initially retrieves from the Registry. The directory is set w
 
 ## Supported types
 
-* Parameter. This is a general value with units. The syntax is  ```('parameter', [Value(60.0, 'MHz'), Value(100.0, 'MHz'), Value(80.0, 'MHz')])```
+* Parameter. This is a general value with units. The syntax is  ```('parameter', [Value(60.0, 'MHz'), Value(100.0, 'MHz'), Value(80.0, 'MHz')])```. The list is of the form ```[min, max, current_value]```.
 
 
 ## Version Control
